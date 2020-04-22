@@ -1,5 +1,11 @@
 Welcome to the Law-School-Copyright wiki!
 ### Dependencies:
+`pip install pandas`
+`pip install PyQt5`
+
+
+Sample format:
+### Dependencies:
 gTTS:
 
 `pip install Django-Gtts`
