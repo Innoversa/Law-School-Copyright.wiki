@@ -1,6 +1,7 @@
 Welcome to the Law-School-Copyright wiki!
 ### Dependencies:
 `pip install pandas`
+
 `pip install PyQt5`
 
 
